@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Create your CampusCare student account and help make your campus better.">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Create Account | CampusCare</title>
+
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Authentication CSS -->
+
+    <link rel="stylesheet" href="../css/auth.css">
+
+</head>
+
+
+<body>
+
+    <main class="auth-page">
+
+
+        <!-- =================================
+             LEFT BRANDING SECTION
+        ================================== -->
+
+        <section class="auth-brand">
+
+            <div class="brand-content">
+
+
+                <!-- Logo -->
+
+                <a href="index.html" class="logo">
+
+                    <span class="logo-icon">C</span>
+
+                    <span class="logo-text">
+                        Campus<span>Care</span>
+                    </span>
+
+                </a>
+
+
+                <!-- Branding Message -->
+
+                <div class="brand-message">
+
+                    <span class="brand-label">
+                        JOIN CAMPUSCARE
+                    </span>
+
+                    <h1>
+                        Your Voice.
+                        <span>Your Campus.</span>
+                        Your Impact.
+                    </h1>
+
+                    <p>
+                        Join your college community and help
+                        create a better campus by reporting
+                        issues that matter.
+                    </p>
+
+                </div>
+
+
+                <!-- Illustration -->
+
+                <div class="brand-illustration">
+
+                    <div class="illustration-circle">
+
+                        <div class="illustration-card">
+
+
+                            <div class="illustration-header">
+
+                                <span class="illustration-logo">
+                                    C
+                                </span>
+
+                                <div>
+
+                                    <h3>CampusCare</h3>
+
+                                    <p>Student Community</p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="illustration-content">
+
+                                <div class="illustration-check">
+                                    ✓
+                                </div>
+
+                                <h3>Be a Part of Change!</h3>
+
+                                <p>
+                                    Together, we can build
+                                    a better campus.
+                                </p>
+
+                            </div>
+
+
+                            <div class="illustration-status">
+
+                                <span></span>
+
+                                Your campus. Your responsibility.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="brand-footer">
+
+                    Making campuses better, one issue at a time.
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             RIGHT REGISTRATION SECTION
+        ================================== -->
+
+        <section class="auth-form-section">
+
+            <div class="auth-form-container">
+
+
+                <!-- Mobile Logo -->
+
+                <a href="index.html" class="logo mobile-logo">
+
+                    <span class="logo-icon">C</span>
+
+                    <span class="logo-text">
+                        Campus<span>Care</span>
+                    </span>
+
+                </a>
+
+
+
+                <!-- Registration Heading -->
+
+                <div class="auth-heading">
+
+                    <span class="welcome-label">
+                        CREATE YOUR ACCOUNT
+                    </span>
+
+                    <h2>Join CampusCare</h2>
+
+                    <p>
+                        Register with your college details
+                        to get started.
+                    </p>
+
+                </div>
+
+
+
+                <!-- =================================
+                     REGISTRATION FORM
+                ================================== -->
+
+                <form id="registerForm" class="auth-form">
+
+
+                    <!-- Full Name -->
+
+                    <div class="form-group">
+
+                        <label for="fullName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- College Email -->
+
+                    <div class="form-group">
+
+                        <label for="registerEmail">
+                            College Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="registerEmail"
+                            name="email"
+                            placeholder="name@college.edu"
+                            autocomplete="email"
+                            maxlength="150"
+                            required
+                        >
+
+                        <small class="input-hint">
+                            Use your official college email address.
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- College Selection -->
+
+                    <div class="form-group">
+
+                        <label for="college">
+                            Select Your College
+                        </label>
+
+                        <select
+                            id="college"
+                            name="collegeId"
+                            required
+                        >
+
+                            <option value="" selected disabled>
+                                Select your college
+                            </option>
+
+                        </select>
+
+                        <small class="input-hint">
+                            Only registered CampusCare colleges
+                            will be available here.
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- Department -->
+
+                    <div class="form-group">
+
+                        <label for="department">
+                            Department
+                        </label>
+
+                        <input
+                            type="text"
+                            id="department"
+                            name="department"
+                            placeholder="e.g. Computer Science"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- Student ID -->
+
+                    <div class="form-group">
+
+                        <label for="studentId">
+                            Student ID / Roll Number
+                        </label>
+
+                        <input
+                            type="text"
+                            id="studentId"
+                            name="studentId"
+                            placeholder="Enter your student ID"
+                            maxlength="50"
+                            required
+                        >
+
+                    </div>
+
+
+
+                    <!-- Password -->
+
+                    <div class="form-group">
+
+                        <label for="registerPassword">
+                            Create Password
+                        </label>
+
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                name="password"
+                                placeholder="Create a strong password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                maxlength="72"
+                                required
+                                autocomplete="new-password"
+                                spellcheck="false"
+                                autocapitalize="off"
+                                autocorrect="off"
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                id="togglePassword"
+                                aria-label="Show password"
+                                aria-pressed="false"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+
+                        <small class="input-hint">
+                            Use at least 8 characters.
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- Confirm Password -->
+
+                    <div class="form-group">
+
+                        <label for="confirmPassword">
+                            Confirm Password
+                        </label>
+
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Re-enter your password"
+                                autocomplete="new-password"
+                                minlength="8"
+                                maxlength="72"
+                                required
+                                autocomplete="new-password"
+                                spellcheck="false"
+                                autocapitalize="off"
+                                autocorrect="off"
+                            >
+
+                            <button
+                                type="button"
+                                class="toggle-password"
+                                id="toggleConfirmPassword"
+                                aria-label="Show confirm password"
+                                aria-pressed="false"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Terms & Conditions -->
+
+                    <div class="form-options">
+
+                        <label class="remember-label">
+
+                            <input
+                                type="checkbox"
+                                id="terms"
+                                name="terms"
+                                required
+                            >
+
+                            <span>
+                                I agree to the
+                                <a href="#" class="terms-link">
+                                    Terms & Conditions
+                                </a>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+
+                    <!-- Form Message -->
+
+                    <div
+                        id="registerMessage"
+                        class="form-message"
+                        role="status"
+                        aria-live="polite"
+                    >
+
+                    </div>
+
+
+
+                    <!-- Register Button -->
+
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                        id="registerButton"
+                    >
+
+                        Create Account
+
+                        <span>→</span>
+
+                    </button>
+
+
+                </form>
+
+
+
+                <!-- Login Link -->
+
+                <div class="auth-switch">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                </div>
+
+
+
+                <!-- Security Information -->
+
+                <div class="auth-divider">
+
+                    <span>SECURE CAMPUS ACCESS</span>
+
+                </div>
+
+
+                <div class="security-note">
+
+                    <span class="security-icon">✓</span>
+
+                    Your account information is protected.
+
+                </div>
+
+
+
+                <!-- Back To Home -->
+
+                <a href="index.html" class="back-home">
+
+                    <span>←</span>
+
+                    Back to Home
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Authentication JavaScript -->
+
+    <script src="../js/auth.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Verify your college email address to activate your CampusCare account.">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Verify Email | CampusCare</title>
+
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Authentication CSS -->
+
+    <link rel="stylesheet" href="../css/auth.css">
+
+</head>
+
+
+<body>
+
+    <main class="auth-page">
+
+
+        <!-- =================================
+             LEFT BRANDING SECTION
+        ================================== -->
+
+        <section class="auth-brand">
+
+            <div class="brand-content">
+
+
+                <!-- Logo -->
+
+                <a href="index.html" class="logo">
+
+                    <span class="logo-icon">C</span>
+
+                    <span class="logo-text">
+                        Campus<span>Care</span>
+                    </span>
+
+                </a>
+
+
+                <!-- Branding Message -->
+
+                <div class="brand-message">
+
+                    <span class="brand-label">
+                        ONE LAST STEP
+                    </span>
+
+                    <h1>
+                        Verify Your Email.
+                        <span>Join Your Campus.</span>
+                    </h1>
+
+                    <p>
+                        A verified email helps keep your
+                        campus community secure and ensures
+                        that every student belongs.
+                    </p>
+
+                </div>
+
+
+                <!-- Illustration -->
+
+                <div class="brand-illustration">
+
+                    <div class="illustration-circle">
+
+                        <div class="illustration-card">
+
+
+                            <div class="illustration-header">
+
+                                <span class="illustration-logo">
+                                    C
+                                </span>
+
+                                <div>
+
+                                    <h3>CampusCare</h3>
+
+                                    <p>Secure Student Access</p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="illustration-content">
+
+                                <div class="illustration-check">
+                                    ✓
+                                </div>
+
+                                <h3>Your Voice Matters!</h3>
+
+                                <p>
+                                    Your verified account
+                                    helps build a better campus.
+                                </p>
+
+                            </div>
+
+
+                            <div class="illustration-status">
+
+                                <span></span>
+
+                                Your campus. Your community.
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="brand-footer">
+
+                    Making campuses better, one issue at a time.
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================
+             RIGHT VERIFICATION SECTION
+        ================================== -->
+
+        <section class="auth-form-section">
+
+            <div class="auth-form-container">
+
+
+                <!-- Mobile Logo -->
+
+                <a href="index.html" class="logo mobile-logo">
+
+                    <span class="logo-icon">C</span>
+
+                    <span class="logo-text">
+                        Campus<span>Care</span>
+                    </span>
+
+                </a>
+
+
+
+                <!-- Verification Heading -->
+
+                <div class="auth-heading">
+
+                    <span class="welcome-label">
+                        EMAIL VERIFICATION
+                    </span>
+
+                    <h2>Verify Your Email</h2>
+
+                    <p>
+                        We've sent a verification code
+                        to your registered college email address.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Email Information -->
+
+                <div class="verification-info">
+
+                    <div class="verification-icon">
+                        ✉
+                    </div>
+
+                    <div class="verification-email-content">
+
+                        <span>Verification email sent to</span>
+
+                        <strong id="verificationEmail">
+                            your college email
+                        </strong>
+
+                    </div>
+
+                    <a href="register.html"
+                        class="change-email">
+                        Change
+                    </a>
+
+                </div>
+
+
+
+                <!-- =================================
+                     VERIFICATION FORM
+                ================================== -->
+
+                <form id="verifyEmailForm" class="auth-form">
+
+
+                    <!-- OTP Input -->
+
+                    <div class="form-group">
+
+                        <label for="verificationCode">
+                            Enter 6-Digit Verification Code
+                        </label>
+
+                        <input
+                            type="text"
+                            id="verificationCode"
+                            name="verificationCode"
+                            placeholder="Enter your 6-digit code"
+                            inputmode="numeric"
+                            autocomplete="one-time-code"
+                            maxlength="6"
+                            pattern="[0-9]{6}"
+                            required
+                        >
+
+                        <small class="input-hint">
+                            Enter the six-digit code sent
+                            to your college email.
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- Resend OTP -->
+
+                    <div class="resend-section">
+
+                        <span>
+                            Didn't receive the code?
+                        </span>
+
+                        <button
+                            type="button"
+                            id="resendCodeButton"
+                            class="resend-button"
+                        >
+                            Resend Code
+                        </button>
+
+                    </div>
+
+
+
+                    <!-- Form Message -->
+
+                    <div
+                        id="verifyMessage"
+                        class="form-message"
+                        role="status"
+                        aria-live="polite"
+                    >
+
+                    </div>
+
+
+
+                    <!-- Verify Button -->
+
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                        id="verifyButton"
+                    >
+
+                        Verify Email
+
+                        <span>→</span>
+
+                    </button>
+
+
+                </form>
+
+
+
+                <!-- Login Link -->
+
+                <div class="auth-switch">
+
+                    Already verified?
+
+                    <a href="login.html">
+                        Login to CampusCare
+                    </a>
+
+                </div>
+
+
+
+                <!-- Security Information -->
+
+                <div class="auth-divider">
+
+                    <span>SECURE CAMPUS ACCESS</span>
+
+                </div>
+
+
+                <div class="security-note">
+
+                    <span class="security-icon">✓</span>
+
+                    Your account information is protected.
+
+                </div>
+
+
+
+                <!-- Back To Home -->
+
+                <a href="index.html" class="back-home">
+
+                    <span>←</span>
+
+                    Back to Home
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Authentication JavaScript -->
+
+    <script src="../js/auth.js"></script>
+
+
+</body>
+
+</html>
